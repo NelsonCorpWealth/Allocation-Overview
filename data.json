@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-01",
-  "generated_at": "2026-12-01T12:17:41+00:00",
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-02T06:19:05-06:00",
   "source": "YCharts (MCP, cloud routine)",
   "models": [
     {
@@ -657,16 +657,8 @@
           "weight": 0.08,
           "holdings": [
             {
-              "ticker": "PDBC",
-              "weight": 0.5
-            },
-            {
-              "ticker": "REZ",
-              "weight": 0.25
-            },
-            {
-              "ticker": "INDS",
-              "weight": 0.25
+              "ticker": "BIL",
+              "weight": 1.0
             }
           ]
         },
@@ -998,16 +990,8 @@
           "weight": 0.1,
           "holdings": [
             {
-              "ticker": "PDBC",
-              "weight": 0.5
-            },
-            {
-              "ticker": "REZ",
-              "weight": 0.25
-            },
-            {
-              "ticker": "INDS",
-              "weight": 0.25
+              "ticker": "BIL",
+              "weight": 1.0
             }
           ]
         },
@@ -1525,10 +1509,6 @@
       "name": "iShares Ultra Short Duration Bond Active ETF",
       "group": "Fixed Income"
     },
-    "INDS": {
-      "name": "Pacer Industrial Real Estate ETF",
-      "group": "Equity"
-    },
     "JMST": {
       "name": "JPMorgan Ultra-Short Municipal Income ETF",
       "group": "Fixed Income"
@@ -1549,10 +1529,6 @@
       "name": "Invesco Russell 1000 Dynamic Multifactor ETF",
       "group": "Equity"
     },
-    "PDBC": {
-      "name": "Invesco Optimum Yld Dvsfd Cmd Str No K-1 ETF",
-      "group": "Real Assets"
-    },
     "PFFV": {
       "name": "Global X Variable Rate Preferred ETF",
       "group": "Equity"
@@ -1563,10 +1539,6 @@
     },
     "PTNQ": {
       "name": "Pacer Trendpilot 100 ETF",
-      "group": "Equity"
-    },
-    "REZ": {
-      "name": "iShares Residential and Multisector Real Estate",
       "group": "Equity"
     },
     "SFLR": {
